@@ -1,3 +1,5 @@
+> This learning exercise is now collected in [ML Foundations](https://github.com/zoga228/ml-foundations/tree/main/exercises/PRODIGY_ML_02). This repository is archived to preserve its original history.
+
 # PRODIGY_ML_02 - Customer Segmentation
 
 Task: create a K-means clustering algorithm to group retail-store customers based on purchase behavior.
